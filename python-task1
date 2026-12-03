@@ -1,0 +1,137 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMpq95sRagXfO/ddDI5RzNk",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/TRUPTI-03-PROG/python-internship/blob/main/python-task1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num1 = float(input(\"Enter first number: \"))\n",
+        "num2 = float(input(\"Enter second number: \"))\n",
+        "operator = input(\"Enter operator (+, -, *, /): \")\n",
+        "\n",
+        "if operator == \"+\":\n",
+        "    print(\"Result =\", num1 + num2)\n",
+        "\n",
+        "elif operator == \"-\":\n",
+        "    print(\"Result =\", num1 - num2)\n",
+        "\n",
+        "elif operator == \"*\":\n",
+        "    print(\"Result =\", num1 * num2)\n",
+        "\n",
+        "elif operator == \"/\":\n",
+        "    if num2 != 0:\n",
+        "        print(\"Result =\", num1 / num2)\n",
+        "    else:\n",
+        "        print(\"Error: Division by zero is not allowed!\")\n",
+        "else:\n",
+        "    print(\"Invalid operator!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ab6AkKXo58ri",
+        "outputId": "084ea501-a08b-4564-f967-148faac693e3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 20\n",
+            "Enter second number: 10\n",
+            "Enter operator (+, -, *, /): +\n",
+            "Result = 30.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"STUDENT MARKSHEET\")\n",
+        "name = input(\"Enter student name: \")\n",
+        "\n",
+        "m1 = float(input(\"Enter marks in Subject 1: \"))\n",
+        "m2 = float(input(\"Enter marks in Subject 2: \"))\n",
+        "m3 = float(input(\"Enter marks in Subject 3: \"))\n",
+        "m4 = float(input(\"Enter marks in Subject 4: \"))\n",
+        "m5 = float(input(\"Enter marks in Subject 5: \"))\n",
+        "\n",
+        "total = m1 + m2 + m3 + m4 + m5\n",
+        "percentage = total / 5\n",
+        "\n",
+        "print(\"\\n----- STUDENT RESULT -----\")\n",
+        "print(\"Student Name:\", name)\n",
+        "print(\"Total Marks:\", total, \"/ 500\")\n",
+        "print(\"Percentage:\", percentage, \"%\")\n",
+        "\n",
+        "if percentage >= 90:\n",
+        "    grade = \"A\"\n",
+        "elif percentage >= 80:\n",
+        "    grade = \"B\"\n",
+        "elif percentage >= 70:\n",
+        "    grade = \"C\"\n",
+        "elif percentage >= 60:\n",
+        "    grade = \"D\"\n",
+        "else:\n",
+        "    grade = \"Fail\"\n",
+        "print(\"Grade:\", grade)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OsMct1VR6d8H",
+        "outputId": "41617020-4fd7-4243-b007-bda9a6a76f98"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "STUDENT MARKSHEET\n",
+            "Enter student name: Trupti\n",
+            "Enter marks in Subject 1: 90\n",
+            "Enter marks in Subject 2: 87\n",
+            "Enter marks in Subject 3: 89\n",
+            "Enter marks in Subject 4: 84\n",
+            "Enter marks in Subject 5: 94\n",
+            "\n",
+            "----- STUDENT RESULT -----\n",
+            "Student Name: Trupti\n",
+            "Total Marks: 444.0 / 500\n",
+            "Percentage: 88.8 %\n",
+            "Grade: B\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
