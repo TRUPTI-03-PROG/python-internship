@@ -1,0 +1,274 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyODydC+9N9A8XSro9Am2Gq3",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/TRUPTI-03-PROG/python-internship/blob/main/task%203%20-python\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S8LRqNdAhSM9",
+        "outputId": "98663ee3-0bab-4906-d0eb-4c46dbbe46f3"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "30\n"
+          ]
+        }
+      ],
+      "source": [
+        "def add(a, b):\n",
+        "    return a + b\n",
+        "\n",
+        "print(add(10, 20))"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "student = {\n",
+        "    \"name\": \"Rahul\",\n",
+        "    \"marks\": 85\n",
+        "}\n",
+        "\n",
+        "print(student[\"name\"])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ft5nlj36hw41",
+        "outputId": "7b379e68-1f51-4715-a21f-f0c9fbe917a1"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Rahul\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "contacts = {}\n",
+        "def add_contact():\n",
+        "    name = input(\"Enter contact name: \")\n",
+        "    number = input(\"Enter phone number: \")\n",
+        "    contacts[name] = number\n",
+        "    print(\"Contact added successfully!\")\n",
+        "\n",
+        "def search_contact():\n",
+        "    name = input(\"Enter name to search: \")\n",
+        "    if name in contacts:\n",
+        "        print(\"Phone Number:\", contacts[name])\n",
+        "    else:\n",
+        "        print(\"Contact not found!\")\n",
+        "\n",
+        "def update_contact():\n",
+        "    name = input(\"Enter name to update: \")\n",
+        "    if name in contacts:\n",
+        "        number = input(\"Enter new phone number: \")\n",
+        "        contacts[name] = number\n",
+        "        print(\"Contact updated successfully!\")\n",
+        "    else:\n",
+        "        print(\"Contact not found!\")\n",
+        "\n",
+        "def delete_contact():\n",
+        "    name = input(\"Enter name to delete: \")\n",
+        "    if name in contacts:\n",
+        "        del contacts[name]\n",
+        "        print(\"Contact deleted successfully!\")\n",
+        "    else:\n",
+        "        print(\"Contact not found!\")\n",
+        "\n",
+        "while True:\n",
+        "    print(\"\\n--- PHONE BOOK MENU ---\")\n",
+        "    print(\"1. Add Contact\")\n",
+        "    print(\"2. Search Contact\")\n",
+        "    print(\"3. Update Contact\")\n",
+        "    print(\"4. Delete Contact\")\n",
+        "    print(\"5. Exit\")\n",
+        "\n",
+        "    choice = input(\"Enter your choice: \")\n",
+        "\n",
+        "    if choice == '1':\n",
+        "        add_contact()\n",
+        "    elif choice == '2':\n",
+        "        search_contact()\n",
+        "    elif choice == '3':\n",
+        "        update_contact()\n",
+        "    elif choice == '4':\n",
+        "        delete_contact()\n",
+        "    elif choice == '5':\n",
+        "        print(\"Exiting Phone Book...\")\n",
+        "        break\n",
+        "    else:\n",
+        "        print(\"Invalid choice! Try again.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "T7twRQpsi8vR",
+        "outputId": "6ebda217-6a2d-457c-ddfb-91efcb5b6e0c"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "--- PHONE BOOK MENU ---\n",
+            "1. Add Contact\n",
+            "2. Search Contact\n",
+            "3. Update Contact\n",
+            "4. Delete Contact\n",
+            "5. Exit\n",
+            "Enter your choice: 1\n",
+            "Enter contact name: Rahul\n",
+            "Enter phone number: 9876543210\n",
+            "Contact added successfully!\n",
+            "\n",
+            "--- PHONE BOOK MENU ---\n",
+            "1. Add Contact\n",
+            "2. Search Contact\n",
+            "3. Update Contact\n",
+            "4. Delete Contact\n",
+            "5. Exit\n",
+            "Enter your choice: 2\n",
+            "Enter name to search: Rahul\n",
+            "Phone Number: 9876543210\n",
+            "\n",
+            "--- PHONE BOOK MENU ---\n",
+            "1. Add Contact\n",
+            "2. Search Contact\n",
+            "3. Update Contact\n",
+            "4. Delete Contact\n",
+            "5. Exit\n",
+            "Enter your choice: 3\n",
+            "Enter name to update: Rahul\n",
+            "Enter new phone number: 9876501234\n",
+            "Contact updated successfully!\n",
+            "\n",
+            "--- PHONE BOOK MENU ---\n",
+            "1. Add Contact\n",
+            "2. Search Contact\n",
+            "3. Update Contact\n",
+            "4. Delete Contact\n",
+            "5. Exit\n",
+            "Enter your choice: 5\n",
+            "Exiting Phone Book...\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Sentence Analysis Using Function\n",
+        "\n",
+        "import string\n",
+        "\n",
+        "def analyze_sentence(sentence):\n",
+        "\n",
+        "    words = sentence.lower().split()\n",
+        "\n",
+        "    words = [word.strip(string.punctuation)\n",
+        "             for word in words]\n",
+        "\n",
+        "    words = [word for word in words if word]\n",
+        "\n",
+        "    word_count = len(words)\n",
+        "\n",
+        "    if word_count == 0:\n",
+        "        return 0, \"No words\", {}\n",
+        "\n",
+        "    longest_word = max(words, key=len)\n",
+        "\n",
+        "    frequency = {}\n",
+        "\n",
+        "    for word in words:\n",
+        "        if word in frequency:\n",
+        "            frequency[word] += 1\n",
+        "        else:\n",
+        "            frequency[word] = 1\n",
+        "\n",
+        "    return word_count, longest_word, frequency\n",
+        "\n",
+        "\n",
+        "sentence = input(\"Enter a sentence: \")\n",
+        "\n",
+        "count, longest, frequency = analyze_sentence(sentence)\n",
+        "\n",
+        "print(\"\\n--- Sentence Analysis ---\")\n",
+        "print(\"Total Number of Words:\", count)\n",
+        "print(\"Longest Word:\", longest)\n",
+        "print(\"Word Frequency:\")\n",
+        "\n",
+        "for word, times in frequency.items():\n",
+        "    print(word, \":\", times)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "69tJLUOuqlaA",
+        "outputId": "fd8c854f-3a7f-4162-8551-abb66ac29502"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a sentence: python is easy and python is powerful\n",
+            "\n",
+            "--- Sentence Analysis ---\n",
+            "Total Number of Words: 7\n",
+            "Longest Word: powerful\n",
+            "Word Frequency:\n",
+            "python : 2\n",
+            "is : 2\n",
+            "easy : 1\n",
+            "and : 1\n",
+            "powerful : 1\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
